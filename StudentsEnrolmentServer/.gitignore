@@ -1,0 +1,58 @@
+```gitignore
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/target/
+/dependency-reduced-pom.xml
+/release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+buildNumber.properties
+.mvn/timing.properties
+
+# IDEs
+/.idea/
+/*.iml
+/out/
+/.idea_modules/
+/.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# Generated sources
+/generated-sources/
+/generated-test-sources/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+*.local
+secrets.properties
+
+# Misc
+*.bak
+*.orig
+```
